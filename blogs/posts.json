@@ -7,7 +7,7 @@
   { "slug": "groom-wedding-outfit-ideas" },
   { "slug": "sherwani-designs-for-groom-2026" },
   { "slug": "bridal-dupatta-draping-styles" },
-  { "slug": "mini-bags-for-brides-wedding-season", "featured":true},
+  { "slug": "mini-bags-for-brides-wedding-season"},
   { "slug": "how-to-choose-bridal-lehenga-size" },
   { "slug": "lakme-fashion-week-backstage-diary" },
   { "slug": "janhvi-kapoor-2026-fashion-looks" },
@@ -32,5 +32,6 @@
   { "slug": "sangeet-night-planning" },
   { "slug": "best-sherwani-styles-grooms-2026" },
   { "slug": "complete-bridal-skincare-routine-3-months" },
-  { "slug": "glamour-blouses-for-brides" }
+  { "slug": "glamour-blouses-for-brides" },
+  { "slug": "alia-bhatt-Style", "featured": true }
 ]
